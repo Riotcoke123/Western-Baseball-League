@@ -1,0 +1,14 @@
+{
+  "name": "wbl-history",
+  "version": "1.0.0",
+  "description": "A history website for the Western Baseball League (1995–2002), an independent baseball league in the Western US and Canada.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
