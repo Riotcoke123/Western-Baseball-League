@@ -1,1 +1,1564 @@
-
+{
+  "league": {
+    "name": "Western Baseball League",
+    "abbr": "WBL",
+    "years": "1995–2002",
+    "founded": 1994,
+    "founder": "Bruce L. Engel",
+    "summary": "An independent professional baseball league based in the Western United States and Western Canada. Its member teams had no affiliation with any Major League Baseball club. It played eight seasons, from 1995 to 2002.",
+    "founding": [
+      "The league was founded in 1994 by Portland, Oregon businessman Bruce L. Engel.",
+      "Engel had promoted an independent league with a team in Portland since at least 1989.",
+      "He had also tried to buy the Seattle Mariners in 1987."
+    ]
+  },
+  "teams": [
+    {
+      "id": "bend",
+      "name": "Bend Bandits",
+      "city": "Bend, Oregon",
+      "start": 1995,
+      "end": 1998,
+      "color": "#3b6e8f",
+      "stadium": "Vince Genna Stadium",
+      "mascot": "Rowdy the Rebel Raccoon",
+      "founded": 1995,
+      "ceased": 2000,
+      "note": "Charter member, Northern Division. Played its last season in 1998; the club formally ceased operations in 2000.",
+      "source": "https://en.wikipedia.org/wiki/Bend_Bandits",
+      "facts": [
+        "Home stadium: Vince Genna Stadium.",
+        "Mascot: Rowdy the Rebel Raccoon.",
+        "Founded in 1995. Last season in 1998; ceased operations in 2000."
+      ]
+    },
+    {
+      "id": "grays-harbor",
+      "name": "Grays Harbor Gulls",
+      "city": "Aberdeen, Washington",
+      "start": 1995,
+      "end": 1998,
+      "color": "#5a7d6a",
+      "note": "Charter member, Northern Division. Suspended operations halfway through 1998; the league took over the club as the Western Warriors.",
+      "source": "https://en.wikipedia.org/wiki/Grays_Harbor_Gulls",
+      "franchise": "gulls"
+    },
+    {
+      "id": "western",
+      "name": "Western Warriors",
+      "city": "No home stadium",
+      "start": 1998,
+      "end": 1998,
+      "color": "#7a5c3e",
+      "note": "League-run continuation of Grays Harbor in 1998. Went on a 68-game road trip with no home park and still reached the championship series. Disbanded before 1999.",
+      "source": "https://en.wikipedia.org/wiki/Western_Warriors_(baseball)",
+      "franchise": "gulls",
+      "facts": [
+        "Formed when the Grays Harbor Gulls ceased operations midway through the 1998 season.",
+        "The league took control of the club and renamed it the Western Warriors.",
+        "With no home stadium, the Warriors played the rest of the season as a 68-game road trip.",
+        "Still reached the 1998 championship series, where Sonoma County swept them 3–0.",
+        "Manager Charlie Kerfeld was named 1998 Manager of the Year.",
+        "Disbanded by the league before the 1999 season."
+      ]
+    },
+    {
+      "id": "surrey",
+      "name": "Surrey Glaciers",
+      "city": "Surrey, British Columbia",
+      "start": 1995,
+      "end": 1995,
+      "color": "#6f8fb3",
+      "note": "Charter member, Northern Division, and the league's only Canadian club. Played one season, then moved to Reno for 1996 as the Reno Chukars.",
+      "source": "https://en.wikipedia.org/wiki/Surrey_Glaciers",
+      "stadium": "Stetson Bowl",
+      "franchise": "glaciers-goldsox"
+    },
+    {
+      "id": "tri-city",
+      "name": "Tri-City Posse",
+      "city": "Tri-Cities, Washington (Pasco)",
+      "start": 1995,
+      "end": 2000,
+      "color": "#a0462f",
+      "note": "Founding member, Northern Division. Lost the 1995 and 1996 finals to Long Beach, finished last in its division in 1997 and 1998, then won the 1999 title over Chico.",
+      "source": "https://en.wikipedia.org/wiki/Tri-City_Posse",
+      "stadium": "Posse Stadium (now Gesa Stadium), west Pasco — built to host the team",
+      "facts": [
+        "Reached the championship series in each of its first two seasons, losing best-of-five series to Long Beach in 1995 and 1996.",
+        "Finished last in its division in 1997 and 1998.",
+        "Won the 1999 league championship by beating the Chico Heat in a best-of-five series.",
+        "Disbanded ahead of the 2001 season. The Pasco City Council signed a 10-year agreement for the Portland Rockies, a Colorado Rockies affiliate, to take over the stadium. Renamed the Tri-City Dust Devils, that team still plays in the Tri-Cities as of 2025."
+      ],
+      "conflict": "The Western Baseball League article says Tri-City \"defected to the Northwest League\" for 2001. The Tri-City Posse article says the Posse disbanded, and the Northwest League club that took over the stadium was the relocated Portland Rockies (now the Tri-City Dust Devils)."
+    },
+    {
+      "id": "long-beach-1",
+      "name": "Long Beach Barracudas / Riptide",
+      "city": "Long Beach, California",
+      "start": 1995,
+      "end": 1996,
+      "color": "#1f6f8b",
+      "note": "Charter member, Southern Division. Won the first two league championships. Founded as the Barracudas in 1995, renamed the Riptide for 1996, then moved to Mission Viejo as the Vigilantes.",
+      "source": "https://en.wikipedia.org/wiki/Long_Beach_Barracudas",
+      "franchise": "long-beach",
+      "logo": "/img/long-beach-barracuda.png",
+      "stadium": "49er Field (Long Beach State) and Blair Field",
+      "facts": [
+        "Founded in 1995 as the Long Beach Barracudas.",
+        "Home games at Long Beach State's 49er Field and at Blair Field.",
+        "Per the league history, the club's former president stripped it of the Barracuda name after the 1995 title, and it was briefly called \"The Franchise\".",
+        "Played 1996 as the Long Beach Riptide.",
+        "Moved to Mission Viejo, California, after the 1996 season as the Mission Viejo Vigilantes."
+      ],
+      "conflict": "The team article spells the name \"Barracudas\" and lists only 1995 under league titles. The Western Baseball League article says \"Barracuda\" and credits Long Beach with both the 1995 and 1996 championships."
+    },
+    {
+      "id": "mission-viejo",
+      "name": "Mission Viejo Vigilantes",
+      "city": "Mission Viejo, California",
+      "start": 1997,
+      "end": 1998,
+      "color": "#4b4f7a",
+      "note": "The relocated Long Beach franchise, in the South Division. Finished last in 1997, then went 49–41 in 1998 but missed the playoffs on a tiebreaker. Folded after 1998 when plans for a permanent stadium fell through.",
+      "source": "https://en.wikipedia.org/wiki/Mission_Viejo_Vigilantes",
+      "franchise": "long-beach",
+      "logo": "/img/mission-viejo-vigilantes.png",
+      "stadium": "A makeshift ballpark on the campus of Saddleback College (Saddleback College Baseball Field)",
+      "facts": [
+        "Founded in 1997 when the Long Beach club moved to Mission Viejo.",
+        "Owned by Pat Elster, brother of MLB shortstop Kevin Elster, and Paula Pyers, a former USC Trojans women's basketball player.",
+        "Former California Angels catcher and manager Buck Rodgers was signed to manage the club.",
+        "1997: finished last in the South at 39–51, but drew 92,960 fans, third-most in the league, despite playing in a makeshift ballpark.",
+        "A $6 million, 4,500-seat ballpark was proposed for 1998. It was scaled back and delayed to 1999, then never built after stadium talks broke down.",
+        "1998: went 49–41, tied for the league's second-best record. The top three teams were all in the South and only two made the playoffs, so the Vigilantes lost the tiebreaker to Sonoma County and missed the postseason.",
+        "1998 attendance fell to 80,208, fourth in the league.",
+        "Pitcher Mike Smith was the league's Pitcher of the Year in both seasons.",
+        "With no prospect of a permanent home, the club ceased operations after the 1998 season."
+      ],
+      "records": [
+        {
+          "season": 1997,
+          "division": "South",
+          "w": 39,
+          "l": 51,
+          "pct": ".433",
+          "finish": "Last, South Division",
+          "manager": "Buck Rodgers",
+          "managerUrl": "https://en.wikipedia.org/wiki/Buck_Rodgers",
+          "playoffs": "Did not qualify",
+          "attendance": 92960
+        },
+        {
+          "season": 1998,
+          "division": "South",
+          "w": 49,
+          "l": 41,
+          "pct": ".544",
+          "finish": "Tied 2nd best in league",
+          "manager": "—",
+          "managerUrl": null,
+          "playoffs": "Missed; lost tiebreaker to Sonoma County",
+          "attendance": 80208
+        }
+      ],
+      "recordTotals": {
+        "w": 88,
+        "l": 92,
+        "pct": ".489",
+        "playoffs": "No postseason appearances"
+      }
+    },
+    {
+      "id": "palm-springs",
+      "name": "Palm Springs Suns",
+      "city": "Palm Springs, California",
+      "start": 1995,
+      "end": 1996,
+      "color": "#d08a2e",
+      "note": "Charter member, Southern Division. Played two seasons in Palm Springs, took 1997 off, then moved to Oxnard as the Pacific Suns.",
+      "source": "https://en.wikipedia.org/wiki/Pacific_Suns",
+      "franchise": "suns",
+      "stadium": "Suns Stadium (Palm Springs Stadium)",
+      "facts": [
+        "Founded in 1995 in Palm Springs, California.",
+        "Team owner and vice president was Al Campanis, a former Brooklyn Dodgers player and Los Angeles Dodgers executive. Don Di Carlo and Paul Schere were co-owners.",
+        "The coaching staff was made up of major league veterans Bill Sudakis, Steve Yeager, Lee Lacy and John Verhoeven.",
+        "Alumni include pitcher Ariel Prieto, who went on to the Oakland Athletics, and pitcher Reynaldo Brito, signed by the Atlanta Braves in 1996.",
+        "Darryl Strawberry, a part-time Palm Springs resident, made cameo appearances with the team, as did Kraig Constantino of the San Diego Padres.",
+        "Sat out the 1997 season, then moved to Oxnard for 1998."
+      ]
+    },
+    {
+      "id": "pacific",
+      "name": "Pacific Suns",
+      "city": "Oxnard, California",
+      "start": 1998,
+      "end": 1998,
+      "color": "#e0a23b",
+      "note": "The former Palm Springs Suns, who moved to Oxnard after a year off. Played the 1998 season and disbanded in 1999.",
+      "source": "https://en.wikipedia.org/wiki/Pacific_Suns",
+      "franchise": "suns",
+      "stadium": "Oxnard College Park",
+      "facts": [
+        "Previously the Palm Springs Suns (1995–1996), at Suns Stadium.",
+        "Played the 1998 season at Oxnard College Park.",
+        "Team owner and vice president was Al Campanis, a former Brooklyn Dodgers player and Los Angeles Dodgers executive. Don Di Carlo and Paul Schere were co-owners.",
+        "The coaching staff was made up of major league veterans Bill Sudakis, Steve Yeager, Lee Lacy and John Verhoeven.",
+        "Alumni include pitcher Ariel Prieto, who went on to the Oakland Athletics, and pitcher Reynaldo Brito, signed by the Atlanta Braves in 1996.",
+        "Darryl Strawberry, a part-time Palm Springs resident, made cameo appearances with the team, as did Kraig Constantino of the San Diego Padres.",
+        "Disbanded in 1999."
+      ]
+    },
+    {
+      "id": "salinas",
+      "name": "Salinas Peppers",
+      "city": "Salinas, California",
+      "start": 1995,
+      "end": 1997,
+      "color": "#b5372b",
+      "note": "Charter member, Southern Division. Founded in 1995 and played three seasons before disbanding ahead of 1998.",
+      "source": "https://en.wikipedia.org/wiki/Salinas_Peppers",
+      "stadium": "Salinas Municipal Stadium",
+      "facts": [
+        "Founded in 1995; played three seasons (1995–1997).",
+        "Home stadium: Salinas Municipal Stadium."
+      ]
+    },
+    {
+      "id": "sonoma",
+      "name": "Sonoma County Crushers",
+      "city": "Rohnert Park, California",
+      "start": 1995,
+      "end": 2002,
+      "color": "#6b3a6e",
+      "note": "Charter member, Southern Division. Won the 1998 title and was the only team to play in all eight WBL seasons, folding along with the league after 2002.",
+      "source": "https://en.wikipedia.org/wiki/Sonoma_County_Crushers",
+      "stadium": "Rohnert Park Stadium (built 1981 for the California League's Redwood Pioneers; demolished 2005)",
+      "mascot": "Crusher, the \"Abominable Sonoman\", with big purple feet for stomping grapes",
+      "colors": "Purple, Cardinal, Black, White",
+      "facts": [
+        "A 16-foot (4.9 m) wall in left field, covered in local wine ads, was called the Wine Sign or the \"Grape Monster\", a nod to Fenway Park's Green Monster.",
+        "The team leaned into Sonoma County's wine industry, including selling wine bottles signed by players at the stadium.",
+        "Rosters mixed young players hoping to catch a pro team's eye with veterans from higher leagues, and Cuban defectors used the team to showcase their skills.",
+        "Former San Francisco Giants outfielder Kevin Mitchell managed the club for a time.",
+        "Chad Zerbe, the club's most notable alumnus, pitched for the Giants from 2000 to 2003, including three appearances and a win in the 2002 World Series."
+      ],
+      "records": [
+        {
+          "season": 1995,
+          "division": "South",
+          "w": 44,
+          "l": 46,
+          "pct": ".489",
+          "finish": "3rd",
+          "manager": "Paul Deese",
+          "managerUrl": null,
+          "playoffs": "Did not qualify"
+        },
+        {
+          "season": 1996,
+          "division": "South",
+          "w": 34,
+          "l": 56,
+          "pct": ".378",
+          "finish": "4th",
+          "manager": "Dick Dietz",
+          "managerUrl": "https://en.wikipedia.org/wiki/Dick_Dietz",
+          "playoffs": "Did not qualify"
+        },
+        {
+          "season": 1997,
+          "division": "South",
+          "w": 56,
+          "l": 34,
+          "pct": ".622",
+          "finish": "1st",
+          "manager": "Dick Dietz",
+          "managerUrl": "https://en.wikipedia.org/wiki/Dick_Dietz",
+          "playoffs": "Lost in playoffs vs. Chico 1–2"
+        },
+        {
+          "season": 1998,
+          "division": "South",
+          "w": 49,
+          "l": 41,
+          "pct": ".544",
+          "finish": "2nd",
+          "manager": "Dick Dietz",
+          "managerUrl": "https://en.wikipedia.org/wiki/Dick_Dietz",
+          "playoffs": "Won in playoffs vs. Chico 3–0; League champions vs. Western 3–0"
+        },
+        {
+          "season": 1999,
+          "division": "—",
+          "w": 41,
+          "l": 49,
+          "pct": ".456",
+          "finish": "3rd",
+          "manager": "Dick Dietz",
+          "managerUrl": "https://en.wikipedia.org/wiki/Dick_Dietz",
+          "playoffs": "Did not qualify"
+        },
+        {
+          "season": 2000,
+          "division": "South",
+          "w": 38,
+          "l": 52,
+          "pct": ".422",
+          "finish": "3rd",
+          "manager": "Jeffrey Leonard",
+          "managerUrl": "https://en.wikipedia.org/wiki/Jeffrey_Leonard",
+          "playoffs": "Did not qualify"
+        },
+        {
+          "season": 2001,
+          "division": "North",
+          "w": 48,
+          "l": 42,
+          "pct": ".533",
+          "finish": "3rd",
+          "manager": "Tim Ireland",
+          "managerUrl": "https://en.wikipedia.org/wiki/Tim_Ireland_(baseball)",
+          "playoffs": "Did not qualify"
+        },
+        {
+          "season": 2002,
+          "division": "North",
+          "w": 49,
+          "l": 41,
+          "pct": ".544",
+          "finish": "2nd",
+          "manager": "Kevin Mitchell",
+          "managerUrl": "https://en.wikipedia.org/wiki/Kevin_Mitchell_(baseball_player)",
+          "playoffs": "Lost in playoffs vs. Chico 1–3"
+        }
+      ],
+      "recordTotals": {
+        "w": 359,
+        "l": 361,
+        "pct": ".499",
+        "playoffs": "Playoff games: 8–5"
+      },
+      "notablePlayers": [
+        {
+          "name": "José Alguacil",
+          "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Alguacil"
+        },
+        {
+          "name": "Lance Blankenship",
+          "url": "https://en.wikipedia.org/wiki/Lance_Blankenship"
+        },
+        {
+          "name": "Bobby Bonds Jr.",
+          "url": "https://en.wikipedia.org/wiki/Bobby_Bonds_Jr."
+        },
+        {
+          "name": "Darrell Brown",
+          "url": "https://en.wikipedia.org/wiki/Darrell_Brown_(baseball)"
+        },
+        {
+          "name": "Tim Cossins",
+          "url": "https://en.wikipedia.org/wiki/Tim_Cossins"
+        },
+        {
+          "name": "Carlos Crawford",
+          "url": "https://en.wikipedia.org/wiki/Carlos_Crawford"
+        },
+        {
+          "name": "Glenn Dishman",
+          "url": "https://en.wikipedia.org/wiki/Glenn_Dishman"
+        },
+        {
+          "name": "Bo Durkac",
+          "url": "https://en.wikipedia.org/wiki/Bo_Durkac"
+        },
+        {
+          "name": "Curtis Goodwin",
+          "url": "https://en.wikipedia.org/wiki/Curtis_Goodwin"
+        },
+        {
+          "name": "Donald Harris",
+          "url": "https://en.wikipedia.org/wiki/Donald_Harris_(baseball)"
+        },
+        {
+          "name": "Wayne Housie",
+          "url": "https://en.wikipedia.org/wiki/Wayne_Housie"
+        },
+        {
+          "name": "Hansel Izquierdo",
+          "url": "https://en.wikipedia.org/wiki/Hansel_Izquierdo"
+        },
+        {
+          "name": "Kurt Knudsen",
+          "url": "https://en.wikipedia.org/wiki/Kurt_Knudsen"
+        },
+        {
+          "name": "James Lofton",
+          "url": "https://en.wikipedia.org/wiki/James_Lofton_(baseball)"
+        },
+        {
+          "name": "Walt McKeel",
+          "url": "https://en.wikipedia.org/wiki/Walt_McKeel"
+        },
+        {
+          "name": "Keith Mitchell",
+          "url": "https://en.wikipedia.org/wiki/Keith_Mitchell_(baseball)"
+        },
+        {
+          "name": "Kevin Mitchell",
+          "url": "https://en.wikipedia.org/wiki/Kevin_Mitchell_(baseball)"
+        },
+        {
+          "name": "Andy Morales",
+          "url": "https://en.wikipedia.org/wiki/Andy_Morales"
+        },
+        {
+          "name": "Eric Newman",
+          "url": "https://en.wikipedia.org/wiki/Eric_Newman_(baseball)"
+        },
+        {
+          "name": "Kevin Pickford",
+          "url": "https://en.wikipedia.org/wiki/Kevin_Pickford"
+        },
+        {
+          "name": "Víctor Rosario",
+          "url": "https://en.wikipedia.org/wiki/V%C3%ADctor_Rosario"
+        },
+        {
+          "name": "Makoto Sasaki",
+          "url": "https://en.wikipedia.org/wiki/Makoto_Sasaki_(baseball)"
+        },
+        {
+          "name": "Tim Scott",
+          "url": "https://en.wikipedia.org/wiki/Tim_Scott_(baseball)"
+        },
+        {
+          "name": "Garry Templeton",
+          "url": "https://en.wikipedia.org/wiki/Garry_Templeton"
+        },
+        {
+          "name": "J. J. Thobe",
+          "url": "https://en.wikipedia.org/wiki/J._J._Thobe"
+        },
+        {
+          "name": "Tom Thobe",
+          "url": "https://en.wikipedia.org/wiki/Tom_Thobe"
+        },
+        {
+          "name": "Steve Wojciechowski",
+          "url": "https://en.wikipedia.org/wiki/Steve_Wojciechowski_(baseball)"
+        },
+        {
+          "name": "Kerry Woodson",
+          "url": "https://en.wikipedia.org/wiki/Kerry_Woodson"
+        },
+        {
+          "name": "Chad Zerbe",
+          "url": "https://en.wikipedia.org/wiki/Chad_Zerbe"
+        }
+      ],
+      "logo": "/img/sonoma-county-crushers.png",
+      "logoSmall": "/img/sonoma-county-crushers-sc.png"
+    },
+    {
+      "id": "reno",
+      "name": "Reno Chukars / Blackjacks",
+      "city": "Reno, Nevada",
+      "start": 1996,
+      "end": 1999,
+      "color": "#8c6d2c",
+      "note": "The former Surrey Glaciers, who moved to Reno in 1996. Lost the 1997 final to Chico, played 1999 as the Reno Blackjacks, then moved to Marysville for 2000.",
+      "source": "https://en.wikipedia.org/wiki/Reno_Chukars",
+      "stadium": "Moana Stadium",
+      "facts": [
+        "Relocated from Surrey, British Columbia, in 1996.",
+        "Home games at Moana Stadium.",
+        "Renamed the Reno Blackjacks in 1999 for their final season in Reno.",
+        "Moved to Marysville, California, for 2000 as the Feather River Mudcats."
+      ],
+      "franchise": "glaciers-goldsox"
+    },
+    {
+      "id": "chico",
+      "name": "Chico Heat",
+      "city": "Chico, California",
+      "start": 1997,
+      "end": 2002,
+      "color": "#c2410c",
+      "note": "Joined in 1997 and won the title in its first season. Reached the championship series in five of its six seasons and won the league's last title in 2002. The most successful pro baseball franchise in Chico's history.",
+      "source": "https://en.wikipedia.org/wiki/Chico_Heat",
+      "stadium": "Nettleton Stadium, on the campus of California State University, Chico",
+      "mascot": "Heater the Dragon",
+      "colors": "Navy Blue, Red, White",
+      "logo": "/img/chico-heat.png",
+      "facts": [
+        "Founded July 29, 1996, by Chico Heat Professional Baseball LLC, with former supermarket entrepreneur Steve Nettleton and his wife Kathy as principal owners.",
+        "Club presidents/GMs included Bob Linscheid, who later became president of the WBL, and Jeff Kragel, who went on to Chico State University.",
+        "Won the league title in its 1997 debut, then had the most regular-season wins in each of the next four seasons.",
+        "Won a second title in 2002, the final season for both the team and the league.",
+        "After the WBL ended, an effort to bring the California League's Visalia Oaks to Chico failed, and the Heat shut down immediately.",
+        "Chico baseball history: preceded by the Oroville/Chico Red Sox of the Class-C Far West League (1948–1949) and followed by the Chico Outlaws of the Golden Baseball League (2005).",
+        "On August 11, 2007, the Chico Outlaws hosted \"Remember The Heat Night\", honoring Steve Nettleton and former Heat players. Heater the Dragon appeared, and over 3,500 fans watched the Outlaws win.",
+        "A second Chico Heat played summer collegiate wood-bat ball in the Great West League from 2016 to 2018, winning GWL titles in 2016 and 2018. Both teams were majority-owned by the Nettletons."
+      ],
+      "conflict": "The Chico Heat article says Chico lost the 1999 final to Tri-City 0–3; the league championship table gives 3–1. The article also spells the first president \"Bob Linscheid\" in its text and \"Bob Linschied\" in its infobox.",
+      "records": [
+        {
+          "season": 1997,
+          "division": "South",
+          "w": 45,
+          "l": 45,
+          "pct": ".500",
+          "finish": "2nd South Division",
+          "manager": "Bill Plummer",
+          "managerUrl": "https://en.wikipedia.org/wiki/Bill_Plummer",
+          "playoffs": "Defeated Reno 3–1 in championship"
+        },
+        {
+          "season": 1998,
+          "division": "South",
+          "w": 63,
+          "l": 26,
+          "pct": ".708",
+          "finish": "1st South Division",
+          "manager": "Bill Plummer",
+          "managerUrl": "https://en.wikipedia.org/wiki/Bill_Plummer",
+          "playoffs": "Lost to Sonoma County 0–3 in semifinals"
+        },
+        {
+          "season": 1999,
+          "division": "—",
+          "w": 63,
+          "l": 27,
+          "pct": ".700",
+          "finish": "1st overall",
+          "manager": "Bill Plummer",
+          "managerUrl": "https://en.wikipedia.org/wiki/Bill_Plummer",
+          "playoffs": "Lost to Tri-City 0–3 in championship"
+        },
+        {
+          "season": 2000,
+          "division": "North",
+          "w": 57,
+          "l": 33,
+          "pct": ".633",
+          "finish": "1st North Division",
+          "manager": "Charlie Kerfeld",
+          "managerUrl": "https://en.wikipedia.org/wiki/Charlie_Kerfeld",
+          "playoffs": "Lost to Zion in championship"
+        },
+        {
+          "season": 2001,
+          "division": "North",
+          "w": 56,
+          "l": 34,
+          "pct": ".622",
+          "finish": "1st North Division",
+          "manager": "Charlie Kerfeld",
+          "managerUrl": "https://en.wikipedia.org/wiki/Charlie_Kerfeld",
+          "playoffs": "Lost to Long Beach in championship"
+        },
+        {
+          "season": 2002,
+          "division": "North",
+          "w": 55,
+          "l": 35,
+          "pct": ".611",
+          "finish": "1st North Division",
+          "manager": "Charlie Kerfeld",
+          "managerUrl": "https://en.wikipedia.org/wiki/Charlie_Kerfeld",
+          "playoffs": "Defeated Long Beach in championship"
+        }
+      ],
+      "recordTotals": {
+        "w": 339,
+        "l": 200,
+        "pct": ".629",
+        "playoffs": "Postseason: 2 titles in 5 finals"
+      }
+    },
+    {
+      "id": "sacramento",
+      "name": "Sacramento Steelheads",
+      "city": "Sacramento, California",
+      "start": 1999,
+      "end": 1999,
+      "color": "#40707a",
+      "note": "Joined in 1999, then moved to Vacaville as the Solano Steelheads.",
+      "source": "https://en.wikipedia.org/wiki/Sacramento_Steelheads",
+      "franchise": "steelheads"
+    },
+    {
+      "id": "solano",
+      "name": "Solano Steelheads",
+      "city": "Vacaville, California",
+      "start": 2000,
+      "end": 2002,
+      "color": "#2f5d66",
+      "note": "The relocated Sacramento franchise. Vic Sanchez was Player of the Year in 2001 and 2002.",
+      "source": "https://en.wikipedia.org/wiki/Solano_Steelheads",
+      "franchise": "steelheads"
+    },
+    {
+      "id": "zion",
+      "name": "Zion Pioneerzz / St. George Pioneerzz",
+      "city": "St. George, Utah",
+      "start": 1999,
+      "end": 2001,
+      "color": "#9a5b2b",
+      "note": "Founded in 1999 as the Zion Pioneerzz and won the 2000 championship. Renamed the St. George Pioneerzz for 2001, then shut down after that season.",
+      "source": "https://en.wikipedia.org/wiki/St._George_Pioneerzz",
+      "stadium": "Bruce Hurst Field",
+      "logo": "/img/st-george-pioneerzz.png",
+      "logoSmall": "/img/st-george-pioneerzz-bull.png",
+      "logoBoxed": true,
+      "facts": [
+        "Founded in 1999 as the Zion Pioneerzz.",
+        "Home stadium: Bruce Hurst Field in St. George, Utah.",
+        "Won the 2000 WBL championship, beating Chico 3 games to 1.",
+        "Renamed the St. George Pioneerzz for the 2001 season, then ceased operations.",
+        "Lost $2 million over its three years of operation."
+      ]
+    },
+    {
+      "id": "yuma",
+      "name": "Yuma Bullfrogs",
+      "city": "Yuma, Arizona",
+      "start": 2000,
+      "end": 2002,
+      "color": "#4f7a3a",
+      "note": "Joined in 2000 and played through the league's final season.",
+      "source": "https://en.wikipedia.org/wiki/Yuma_Bullfrogs"
+    },
+    {
+      "id": "feather-river",
+      "name": "Feather River Mudcats",
+      "city": "Marysville, California",
+      "start": 2000,
+      "end": 2000,
+      "color": "#6d6a4a",
+      "note": "The former Reno franchise, in its first Marysville season. Renamed the Feather River Fury for 2001 because \"Mudcats\" infringed the Carolina Mudcats' trademark, but filed for bankruptcy before the season and never played under that name.",
+      "source": "https://en.wikipedia.org/wiki/Feather_River_Mudcats",
+      "stadium": "Bryant Field",
+      "facts": [
+        "Founded in 2000 when the Reno BlackJacks moved to Marysville and changed their name.",
+        "Home stadium: Bryant Field.",
+        "The Carolina Mudcats, an older and larger minor league team, objected to the name and demanded a change, so the club planned to become the Feather River Fury for 2001.",
+        "Filed for bankruptcy before the 2001 season and never played as the Fury. Marysville had no baseball in 2001.",
+        "Replaced in 2002 by the Yuba-Sutter Gold Sox, who played until the league folded after that season."
+      ],
+      "franchise": "glaciers-goldsox",
+      "conflict": "The Feather River Mudcats article says the team played two seasons and ceased operations after 2001. The Yuba-Sutter Gold Sox article says it filed for bankruptcy before 2001 and Marysville had no baseball that season, and the league article lists Feather River as folding before 2001. The site follows the two sources that agree (2000 only)."
+    },
+    {
+      "id": "valley",
+      "name": "Valley Vipers",
+      "city": "Scottsdale, Arizona",
+      "start": 2000,
+      "end": 2000,
+      "color": "#3d7a5f",
+      "note": "Joined in 2000 and folded after one season."
+    },
+    {
+      "id": "long-beach-2",
+      "name": "Long Beach Breakers",
+      "city": "Long Beach, California",
+      "start": 2001,
+      "end": 2002,
+      "color": "#1d5f9a",
+      "note": "Brought the league back to Long Beach in 2001 and won the title in its first season. Lost the 2002 final to Chico, then folded with the league.",
+      "source": "https://en.wikipedia.org/wiki/Long_Beach_Breakers",
+      "stadium": "Blair Field (also a home park of the 1995–96 Long Beach club)",
+      "facts": [
+        "Founded in 2001 and owned by California businessman Jerry Schoenfeld.",
+        "Won the league championship in their 2001 debut, beating Chico 3 games to 2.",
+        "Managed by former Los Angeles Dodgers catcher Steve Yeager, who had earlier coached for the Palm Springs/Pacific Suns.",
+        "Coaches: bench and hitting coach Joe Magno, a former Cincinnati Reds associate scout and college coach, plus pitching coaches John Curtis (California Angels) and George Throop (Kansas City Royals).",
+        "Players included Matt Luke, Marc Gutfeld and pitcher Ritchie Linares.",
+        "Folded along with the league after the 2002 season.",
+        "Long Beach baseball returned in 2005 with the Golden Baseball League's Long Beach Armada."
+      ]
+    },
+    {
+      "id": "yuba-sutter",
+      "name": "Yuba-Sutter Gold Sox",
+      "city": "Marysville, California",
+      "start": 2002,
+      "end": 2002,
+      "color": "#b08d1e",
+      "note": "The City of Marysville ran the old Surrey/Reno/Feather River franchise in 2002 to keep the city-owned ballpark in use, renaming it the Yuba-Sutter Gold Sox. The WBL disbanded after that season, ending the club's run as a professional team.",
+      "source": "https://en.wikipedia.org/wiki/Yuba-Sutter_Gold_Sox",
+      "stadium": "Bryant Field, next to Ellis Lake",
+      "mascot": "Mr. G, a gecko-like creature popular with kids",
+      "logo": "/img/yuba-sutter-gold-sox.png",
+      "facts": [
+        "The name honors Yuba-Sutter, the two counties on either side of the river from Marysville and Yuba City, which was called the \"Gateway to the Gold Fields\" during the California gold rush.",
+        "Played home games at Bryant Field from 2002 to 2022.",
+        "After the WBL, continued as a summer collegiate wood-bat club. It was renamed the Marysville Gold Sox in 2010, then later went back to \"Yuba-Sutter\".",
+        "Later ceased operations and was replaced by the Marysville Drakes of the Pecos League."
+      ],
+      "franchise": "glaciers-goldsox"
+    }
+  ],
+  "seasons": [
+    {
+      "year": 1995,
+      "teamCount": 8,
+      "teams": [
+        "bend",
+        "grays-harbor",
+        "surrey",
+        "tri-city",
+        "long-beach-1",
+        "palm-springs",
+        "salinas",
+        "sonoma"
+      ],
+      "divisions": {
+        "Northern": [
+          "bend",
+          "grays-harbor",
+          "surrey",
+          "tri-city"
+        ],
+        "Southern": [
+          "long-beach-1",
+          "palm-springs",
+          "salinas",
+          "sonoma"
+        ]
+      },
+      "events": [
+        "The league begins play with eight teams in two divisions.",
+        "Long Beach wins the inaugural championship over Tri-City, 3 games to 1.",
+        "Afterward, the club's former president strips it of the 'Barracuda' nickname, and the team is renamed 'The Franchise'."
+      ],
+      "standings": {
+        "source": "howe",
+        "halves": [
+          {
+            "label": "First Half",
+            "divisions": {
+              "North": [
+                {
+                  "team": "Surrey",
+                  "teamId": "surrey",
+                  "w": 26,
+                  "l": 16,
+                  "pct": ".619",
+                  "gb": "—"
+                },
+                {
+                  "team": "Bend",
+                  "teamId": "bend",
+                  "w": 22,
+                  "l": 23,
+                  "pct": ".489",
+                  "gb": "5.5"
+                },
+                {
+                  "team": "Grays Harbor",
+                  "teamId": "grays-harbor",
+                  "w": 18,
+                  "l": 26,
+                  "pct": ".409",
+                  "gb": "9.0"
+                },
+                {
+                  "team": "Tri-City",
+                  "teamId": "tri-city",
+                  "w": 18,
+                  "l": 27,
+                  "pct": ".400",
+                  "gb": "9.5"
+                }
+              ],
+              "South": [
+                {
+                  "team": "Salinas",
+                  "teamId": "salinas",
+                  "w": 27,
+                  "l": 18,
+                  "pct": ".600",
+                  "gb": "—"
+                },
+                {
+                  "team": "Long Beach",
+                  "teamId": "long-beach-1",
+                  "w": 24,
+                  "l": 21,
+                  "pct": ".533",
+                  "gb": "3.0"
+                },
+                {
+                  "team": "Palm Springs",
+                  "teamId": "palm-springs",
+                  "w": 21,
+                  "l": 22,
+                  "pct": ".488",
+                  "gb": "5.0"
+                },
+                {
+                  "team": "Sonoma County",
+                  "teamId": "sonoma",
+                  "w": 21,
+                  "l": 24,
+                  "pct": ".467",
+                  "gb": "6.0"
+                }
+              ]
+            }
+          },
+          {
+            "label": "Second Half",
+            "divisions": {
+              "North": [
+                {
+                  "team": "Tri-City",
+                  "teamId": "tri-city",
+                  "w": 27,
+                  "l": 19,
+                  "pct": ".587",
+                  "gb": "—",
+                  "mark": "+"
+                },
+                {
+                  "team": "Bend",
+                  "teamId": "bend",
+                  "w": 26,
+                  "l": 20,
+                  "pct": ".565",
+                  "gb": "1.0"
+                },
+                {
+                  "team": "Grays Harbor",
+                  "teamId": "grays-harbor",
+                  "w": 13,
+                  "l": 33,
+                  "pct": ".283",
+                  "gb": "14.0"
+                },
+                {
+                  "team": "Surrey",
+                  "teamId": "surrey",
+                  "w": 12,
+                  "l": 36,
+                  "pct": ".250",
+                  "gb": "16.0"
+                }
+              ],
+              "South": [
+                {
+                  "team": "Salinas",
+                  "teamId": "salinas",
+                  "w": 33,
+                  "l": 12,
+                  "pct": ".733",
+                  "gb": "—"
+                },
+                {
+                  "team": "Long Beach",
+                  "teamId": "long-beach-1",
+                  "w": 28,
+                  "l": 17,
+                  "pct": ".622",
+                  "gb": "5.0"
+                },
+                {
+                  "team": "Sonoma County",
+                  "teamId": "sonoma",
+                  "w": 23,
+                  "l": 22,
+                  "pct": ".511",
+                  "gb": "10.0"
+                },
+                {
+                  "team": "Palm Springs",
+                  "teamId": "palm-springs",
+                  "w": 22,
+                  "l": 25,
+                  "pct": ".468",
+                  "gb": "12.0"
+                }
+              ]
+            },
+            "note": "+ Tri-City defeated Bend, 9–5, in a one-game playoff for the second-half Northern Division title."
+          }
+        ],
+        "composite": {
+          "vsOrder": [
+            "Sls",
+            "LB",
+            "B",
+            "TC",
+            "SC",
+            "PS",
+            "Sy",
+            "GH"
+          ],
+          "rows": [
+            {
+              "team": "Salinas",
+              "teamId": "salinas",
+              "w": 60,
+              "l": 30,
+              "pct": ".667",
+              "gb": "—",
+              "vs": [
+                null,
+                7,
+                9,
+                8,
+                7,
+                13,
+                8,
+                8
+              ]
+            },
+            {
+              "team": "Long Beach",
+              "teamId": "long-beach-1",
+              "w": 52,
+              "l": 38,
+              "pct": ".578",
+              "gb": "8",
+              "vs": [
+                7,
+                null,
+                8,
+                7,
+                6,
+                7,
+                8,
+                9
+              ]
+            },
+            {
+              "team": "Bend",
+              "teamId": "bend",
+              "w": 48,
+              "l": 43,
+              "pct": ".527",
+              "gb": "12.5",
+              "vs": [
+                3,
+                4,
+                null,
+                9,
+                5,
+                7,
+                10,
+                10
+              ]
+            },
+            {
+              "team": "Tri-City",
+              "teamId": "tri-city",
+              "w": 45,
+              "l": 46,
+              "pct": ".495",
+              "gb": "15.5",
+              "vs": [
+                4,
+                5,
+                6,
+                null,
+                10,
+                4,
+                7,
+                9
+              ]
+            },
+            {
+              "team": "Sonoma County",
+              "teamId": "sonoma",
+              "w": 44,
+              "l": 46,
+              "pct": ".489",
+              "gb": "16",
+              "vs": [
+                7,
+                8,
+                7,
+                2,
+                null,
+                7,
+                7,
+                6
+              ]
+            },
+            {
+              "team": "Palm Springs",
+              "teamId": "palm-springs",
+              "w": 43,
+              "l": 47,
+              "pct": ".478",
+              "gb": "17",
+              "vs": [
+                1,
+                7,
+                5,
+                8,
+                7,
+                null,
+                7,
+                8
+              ]
+            },
+            {
+              "team": "Surrey",
+              "teamId": "surrey",
+              "w": 38,
+              "l": 52,
+              "pct": ".422",
+              "gb": "22",
+              "vs": [
+                4,
+                4,
+                4,
+                7,
+                5,
+                5,
+                null,
+                9
+              ]
+            },
+            {
+              "team": "Grays Harbor",
+              "teamId": "grays-harbor",
+              "w": 31,
+              "l": 59,
+              "pct": ".344",
+              "gb": "29",
+              "vs": [
+                4,
+                3,
+                4,
+                5,
+                6,
+                4,
+                5,
+                null
+              ]
+            }
+          ]
+        },
+        "attendance": [
+          {
+            "team": "Tri-City",
+            "teamId": "tri-city",
+            "total": 98248,
+            "openings": 45,
+            "avg": 2183
+          },
+          {
+            "team": "Grays Harbor",
+            "teamId": "grays-harbor",
+            "total": 82450,
+            "openings": 44,
+            "avg": 1874
+          },
+          {
+            "team": "Sonoma County",
+            "teamId": "sonoma",
+            "total": 84173,
+            "openings": 45,
+            "avg": 1871
+          },
+          {
+            "team": "Surrey",
+            "teamId": "surrey",
+            "total": 53769,
+            "openings": 39,
+            "avg": 1379
+          },
+          {
+            "team": "Palm Springs",
+            "teamId": "palm-springs",
+            "total": 61595,
+            "openings": 45,
+            "avg": 1369
+          },
+          {
+            "team": "Long Beach",
+            "teamId": "long-beach-1",
+            "total": 61120,
+            "openings": 45,
+            "avg": 1358
+          },
+          {
+            "team": "Salinas",
+            "teamId": "salinas",
+            "total": 56579,
+            "openings": 45,
+            "avg": 1257
+          },
+          {
+            "team": "Bend",
+            "teamId": "bend",
+            "total": 53465,
+            "openings": 45,
+            "avg": 1188
+          }
+        ]
+      }
+    },
+    {
+      "year": 1996,
+      "teamCount": 8,
+      "teams": [
+        "bend",
+        "grays-harbor",
+        "tri-city",
+        "long-beach-1",
+        "palm-springs",
+        "salinas",
+        "sonoma",
+        "reno"
+      ],
+      "events": [
+        "The Surrey Glaciers move to Reno and become the Reno Chukars.",
+        "Long Beach, now the Riptide, wins a second straight title, again beating Tri-City 3 games to 1."
+      ]
+    },
+    {
+      "year": 1997,
+      "teamCount": 8,
+      "teams": [
+        "bend",
+        "grays-harbor",
+        "tri-city",
+        "mission-viejo",
+        "salinas",
+        "sonoma",
+        "reno",
+        "chico"
+      ],
+      "events": [
+        "The Chico Heat join the league.",
+        "Palm Springs takes the year off.",
+        "Long Beach becomes the Mission Viejo Vigilantes.",
+        "Chico wins the championship in its first season, beating Reno."
+      ]
+    },
+    {
+      "year": 1998,
+      "teamCount": 8,
+      "teams": [
+        "bend",
+        "grays-harbor",
+        "western",
+        "tri-city",
+        "mission-viejo",
+        "pacific",
+        "sonoma",
+        "reno",
+        "chico"
+      ],
+      "events": [
+        "Salinas disbands. The dormant Palm Springs franchise moves to Oxnard as the Pacific Suns.",
+        "Grays Harbor suspends operations halfway through the season. The league takes over the club, which continues as the Western Warriors.",
+        "The Warriors play a 68-game road trip with no home stadium, yet still reach the championship series.",
+        "Sonoma County sweeps the Warriors 3–0 for the title."
+      ]
+    },
+    {
+      "year": 1999,
+      "teamCount": 6,
+      "teams": [
+        "tri-city",
+        "sonoma",
+        "reno",
+        "chico",
+        "sacramento",
+        "zion"
+      ],
+      "events": [
+        "The league disbands the Western Warriors; Mission Viejo, Bend and Pacific also fold.",
+        "The Sacramento Steelheads and Zion Pioneerzz join, and the WBL becomes a six-team league.",
+        "Reno plays the season as the Reno Blackjacks.",
+        "Tri-City wins the championship, 3 games to 1 over Chico."
+      ]
+    },
+    {
+      "year": 2000,
+      "teamCount": 8,
+      "teams": [
+        "tri-city",
+        "sonoma",
+        "chico",
+        "solano",
+        "zion",
+        "yuma",
+        "feather-river",
+        "valley"
+      ],
+      "events": [
+        "Reno moves to Marysville as the Feather River Mudcats. Sacramento moves to Vacaville as the Solano Steelheads.",
+        "The Yuma Bullfrogs, Feather River Mudcats and Valley Vipers join, bringing the league back to eight teams.",
+        "The Zion Pioneerzz win the championship, 3 games to 1 over Chico."
+      ]
+    },
+    {
+      "year": 2001,
+      "teamCount": 6,
+      "teams": [
+        "sonoma",
+        "chico",
+        "solano",
+        "zion",
+        "yuma",
+        "long-beach-2"
+      ],
+      "events": [
+        "Valley folds. Feather River (renamed the Feather River Fury over a trademark dispute) files for bankruptcy before the season and sits out. Tri-City also leaves: the Posse disbands, and the Pasco stadium goes to a Northwest League club, the relocated Portland Rockies (later the Tri-City Dust Devils).",
+        "The league returns to Long Beach with the expansion Long Beach Breakers.",
+        "The Zion Pioneerzz are renamed the St. George Pioneerzz.",
+        "The Breakers win the title as an expansion team, 3 games to 2 over Chico."
+      ]
+    },
+    {
+      "year": 2002,
+      "teamCount": 6,
+      "teams": [
+        "sonoma",
+        "chico",
+        "solano",
+        "yuma",
+        "long-beach-2",
+        "yuba-sutter"
+      ],
+      "events": [
+        "St. George folds. The City of Marysville revives the old Feather River franchise as the Yuba-Sutter Gold Sox.",
+        "In the league's final season, the Chico Heat win the championship, 3 games to 1 over Long Beach.",
+        "The Western Baseball League folds after the season."
+      ]
+    }
+  ],
+  "champions": [
+    {
+      "year": 1995,
+      "winner": "Long Beach Riptide",
+      "winnerId": "long-beach-1",
+      "loser": "Tri-City Posse",
+      "loserId": "tri-city",
+      "result": "3–1"
+    },
+    {
+      "year": 1996,
+      "winner": "Long Beach Riptide",
+      "winnerId": "long-beach-1",
+      "loser": "Tri-City Posse",
+      "loserId": "tri-city",
+      "result": "3–1"
+    },
+    {
+      "year": 1997,
+      "winner": "Chico Heat",
+      "winnerId": "chico",
+      "loser": "Reno Chukars",
+      "loserId": "reno",
+      "result": "3–1",
+      "note": "The league history text gives this series as 3–2; the championship table and the Chico Heat article give 3–1."
+    },
+    {
+      "year": 1998,
+      "winner": "Sonoma County Crushers",
+      "winnerId": "sonoma",
+      "loser": "Western Warriors",
+      "loserId": "western",
+      "result": "3–0"
+    },
+    {
+      "year": 1999,
+      "winner": "Tri-City Posse",
+      "winnerId": "tri-city",
+      "loser": "Chico Heat",
+      "loserId": "chico",
+      "result": "3–1",
+      "note": "The Chico Heat article gives this series as 0–3; the league championship table gives 3–1."
+    },
+    {
+      "year": 2000,
+      "winner": "Zion Pioneerzz",
+      "winnerId": "zion",
+      "loser": "Chico Heat",
+      "loserId": "chico",
+      "result": "3–1"
+    },
+    {
+      "year": 2001,
+      "winner": "Long Beach Breakers",
+      "winnerId": "long-beach-2",
+      "loser": "Chico Heat",
+      "loserId": "chico",
+      "result": "3–2"
+    },
+    {
+      "year": 2002,
+      "winner": "Chico Heat",
+      "winnerId": "chico",
+      "loser": "Long Beach Breakers",
+      "loserId": "long-beach-2",
+      "result": "3–1"
+    }
+  ],
+  "awards": [
+    {
+      "year": 1995,
+      "player": "Kyle Washington",
+      "playerTeam": "Sonoma County",
+      "pitcher": "John Weglarz",
+      "pitcherTeam": "Tri-City",
+      "manager": "Dave Holt",
+      "managerTeam": "Salinas"
+    },
+    {
+      "year": 1996,
+      "player": "Rick Prieto",
+      "playerTeam": "Salinas",
+      "pitcher": "Paul Anderson",
+      "pitcherTeam": "Long Beach",
+      "manager": "Butch Hughes",
+      "managerTeam": "Reno"
+    },
+    {
+      "year": 1997,
+      "player": "Todd Takayoshi",
+      "playerTeam": "Reno",
+      "pitcher": "Mike Smith",
+      "pitcherTeam": "Mission Viejo",
+      "manager": "Dick Dietz",
+      "managerTeam": "Sonoma County"
+    },
+    {
+      "year": 1998,
+      "player": "Todd Pridy",
+      "playerTeam": "Salinas",
+      "pitcher": "Mike Smith",
+      "pitcherTeam": "Mission Viejo",
+      "manager": "Charlie Kerfeld",
+      "managerTeam": "Western"
+    },
+    {
+      "year": 1999,
+      "player": "Justin Drizos",
+      "playerTeam": "Reno",
+      "pitcher": "Ryan Bowen",
+      "pitcherTeam": "Sacramento",
+      "manager": "Bill Plummer",
+      "managerTeam": "Chico"
+    },
+    {
+      "year": 2000,
+      "player": "Robert Muro",
+      "playerTeam": "Zion",
+      "pitcher": "Jason Olsen",
+      "pitcherTeam": "Feather River",
+      "manager": null,
+      "managerTeam": null
+    },
+    {
+      "year": 2001,
+      "player": "Vic Sanchez",
+      "playerTeam": "Solano",
+      "pitcher": "Greg Bicknell",
+      "pitcherTeam": "Chico",
+      "manager": "Charlie Kerfeld",
+      "managerTeam": "Chico"
+    },
+    {
+      "year": 2002,
+      "player": "Vic Sanchez",
+      "playerTeam": "Solano",
+      "pitcher": "Jeff Harris",
+      "pitcherTeam": "Chico",
+      "manager": "Charlie Kerfeld",
+      "managerTeam": "Chico"
+    }
+  ],
+  "legacy": [
+    {
+      "year": "2003–2004",
+      "text": "After the WBL folded, the western United States went without independent baseball until 2005."
+    },
+    {
+      "year": "2005",
+      "text": "Former WBL cities Chico, Long Beach and Yuma got franchises in the new Golden Baseball League. Long Beach's team was the Long Beach Armada, and Chico's was the Chico Outlaws."
+    },
+    {
+      "year": "2006",
+      "text": "Reno joined the Golden Baseball League."
+    },
+    {
+      "year": "2007",
+      "text": "On August 11, the Chico Outlaws held \"Remember The Heat Night\" at Nettleton Stadium, honoring former Heat owner Steve Nettleton and Heat players."
+    },
+    {
+      "year": "2007",
+      "text": "St. George joined the Golden Baseball League."
+    },
+    {
+      "year": "2014",
+      "text": "On September 9, it was reported that the Grays Harbor Gulls would return in 2015 in the new Mount Rainier Professional Baseball League, again playing at Olympic Stadium. The new Gulls had no ties to the original team."
+    },
+    {
+      "year": "2015",
+      "text": "The Gulls and the MRPBL folded halfway through their first season because of financial problems."
+    },
+    {
+      "year": "2016–2018",
+      "text": "The Chico Heat name returned for a summer collegiate wood-bat team in the Great West League, winning league titles in 2016 and 2018."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Western Baseball League",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Western_Baseball_League",
+      "covers": "League history, season-by-season changes, championship series, awards, legacy"
+    },
+    {
+      "title": "Bend Bandits",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bend_Bandits",
+      "covers": "Bend Bandits stadium, mascot, founding and closure"
+    },
+    {
+      "title": "Tri-City Posse",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tri-City_Posse",
+      "covers": "Posse Stadium (Gesa Stadium), season results, how the team ended, the Tri-City Dust Devils"
+    },
+    {
+      "title": "Yuba-Sutter Gold Sox",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yuba-Sutter_Gold_Sox",
+      "covers": "Surrey → Reno → Feather River → Yuba-Sutter franchise lineage, ballparks, mascot, later years"
+    },
+    {
+      "id": "howe",
+      "title": "1995 Western League Final Standings & Attendance Report",
+      "publisher": "Howe Sportsdata International",
+      "url": null,
+      "covers": "1995 first- and second-half division standings, composite standings with head-to-head records, attendance",
+      "notice": "Copyright by Howe SportsData International, Fish Pier, West #2, Boston, MA 02210 (617) 951-1379"
+    },
+    {
+      "title": "Sonoma County Crushers",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sonoma_County_Crushers",
+      "covers": "Rohnert Park Stadium, the Grape Monster, mascot, season-by-season results, notable players"
+    },
+    {
+      "title": "Salinas Peppers",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Salinas_Peppers",
+      "covers": "Salinas Municipal Stadium, founding, seasons played"
+    },
+    {
+      "title": "Pacific Suns",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pacific_Suns",
+      "covers": "Palm Springs and Oxnard years, ballparks, ownership (Al Campanis), coaches, alumni"
+    },
+    {
+      "title": "Long Beach Barracudas",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Long_Beach_Barracudas",
+      "covers": "49er Field and Blair Field, Barracudas → Riptide → Mission Viejo Vigilantes"
+    },
+    {
+      "title": "Chico Heat",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chico_Heat",
+      "covers": "Nettleton Stadium, ownership, Heater the Dragon, year-by-year record, later Chico Heat (2016–2018)"
+    },
+    {
+      "title": "St. George Pioneerzz",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/St._George_Pioneerzz",
+      "covers": "Bruce Hurst Field, Zion → St. George rename, 2000 title, $2 million in losses"
+    },
+    {
+      "title": "Western Warriors (baseball)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Western_Warriors_(baseball)",
+      "covers": "How the Grays Harbor Gulls became the league-run Western Warriors, the 68-game road trip"
+    },
+    {
+      "title": "Mission Viejo Vigilantes",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mission_Viejo_Vigilantes",
+      "covers": "Saddleback College ballpark, ownership, Buck Rodgers, 1997–1998 records and attendance, failed stadium plan"
+    },
+    {
+      "title": "Feather River Mudcats",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Feather_River_Mudcats",
+      "covers": "Bryant Field, the move from Reno, the Carolina Mudcats name dispute, replacement by the Gold Sox"
+    },
+    {
+      "title": "Long Beach Breakers",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Long_Beach_Breakers",
+      "covers": "Blair Field, owner Jerry Schoenfeld, Steve Yeager and coaching staff, players, Long Beach Armada"
+    }
+  ],
+  "license": {
+    "text": "Text adapted from Wikipedia, available under the Creative Commons Attribution-ShareAlike 4.0 License.",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "franchises": [
+    {
+      "id": "glaciers-goldsox",
+      "name": "Surrey → Reno → Marysville",
+      "chain": [
+        "surrey",
+        "reno",
+        "feather-river",
+        "yuba-sutter"
+      ],
+      "gap": "Dormant in 2001 (bankruptcy)",
+      "source": "https://en.wikipedia.org/wiki/Yuba-Sutter_Gold_Sox"
+    },
+    {
+      "id": "long-beach",
+      "name": "Long Beach → Mission Viejo",
+      "chain": [
+        "long-beach-1",
+        "mission-viejo"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Western_Baseball_League"
+    },
+    {
+      "id": "suns",
+      "name": "Palm Springs → Oxnard",
+      "chain": [
+        "palm-springs",
+        "pacific"
+      ],
+      "gap": "Dormant in 1997",
+      "source": "https://en.wikipedia.org/wiki/Pacific_Suns"
+    },
+    {
+      "id": "gulls",
+      "name": "Grays Harbor → Western Warriors",
+      "chain": [
+        "grays-harbor",
+        "western"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Western_Baseball_League"
+    },
+    {
+      "id": "steelheads",
+      "name": "Sacramento → Solano",
+      "chain": [
+        "sacramento",
+        "solano"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Western_Baseball_League"
+    }
+  ]
+}
